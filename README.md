@@ -1,1 +1,3 @@
-# devops-lab
+# DevOps Lab
+
+This project is for learning Git 🚀 
